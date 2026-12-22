@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; img-src 'self' file: data:; connect-src 'none'; object-src 'none'; base-uri 'none'">
+  <title>SuperTuxKart Classic TV</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="world" width="1280" height="720"></canvas>
+  <canvas id="flat" width="1280" height="720" hidden></canvas>
+  <main id="menu">
+    <div id="garage">
+      <header><img src="assets/logo.png" alt="SuperTuxKart"><b>CLASSIC TV</b></header>
+      <section id="options"></section>
+    </div>
+    <div id="preview">
+      <div id="driver"></div>
+      <article><canvas id="route" width="260" height="165"></canvas>
+        <div><small id="distance"></small><h2 id="course">Wird geladen …</h2><div id="record"></div></div>
+      </article>
+    </div>
+    <footer><span><b>↑ ↓</b> Auswahl</span><span><b>← →</b> Ändern</span><span><b>OK</b> Bestätigen</span><span><b>↩</b> Zurück</span></footer>
+  </main>
+  <div id="hud" hidden>
+    <div id="position"></div><div id="clock"></div>
+    <div id="banner"></div><div id="notice"></div>
+    <canvas id="map" width="270" height="185"></canvas>
+    <div id="power">
+      <div id="slots">
+        <div id="first"><img id="itemIcon" alt="">OK / A</div>
+        <div id="second"><img id="reserveIcon" alt="">Danach</div>
+        <div id="nitro"><span><img src="assets/nitro.png" alt="Nitro"><b id="charge"></b></span>↑ / X</div>
+      </div>
+      <div id="active"></div>
+    </div>
+    <div id="speed"></div>
+  </div>
+  <div id="modal" hidden><section><h1 id="heading"></h1><div id="description"></div><div id="choices"></div></section></div>
+  <script src="assets/params.js"></script><script src="assets/karts.js"></script>
+  <script src="assets/cups.js"></script><script src="assets/tracks.js"></script>
+  <script src="race.js"></script><script src="renderer.js"></script>
+  <script src="assets/models.js"></script><script src="assets/textures.js"></script>
+  <script src="display.js"></script><script src="main.js"></script>
+</body>
+</html>

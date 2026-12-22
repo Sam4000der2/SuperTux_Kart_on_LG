@@ -1,0 +1,5 @@
+.build/
+node_modules/
+__pycache__/
+/init-git-sync.sh
+init-git-sync.sh

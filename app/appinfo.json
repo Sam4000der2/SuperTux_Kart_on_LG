@@ -1,0 +1,13 @@
+{
+  "id": "de.stkclassic.tv",
+  "version": "1.3.0",
+  "vendor": "STK Classic TV Community",
+  "title": "SuperTuxKart Classic TV",
+  "type": "web",
+  "main": "index.html",
+  "icon": "icon.png",
+  "largeIcon": "largeIcon.png",
+  "iconColor": "#102641",
+  "resolution": "1920x1080",
+  "disableBackHistoryAPI": true
+}

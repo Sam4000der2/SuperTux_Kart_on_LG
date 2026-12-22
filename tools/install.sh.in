@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+if [[ $# != 1 || -z "$1" || "$1" == -* ]]; then
+  echo 'Aufruf für ein eingerichtetes webOS-Gerät, zum Beispiel: bash install.sh g4' >&2
+  exit 2
+fi
+device=$1
+for tool in sha256sum ares-install ares-launch; do
+  if ! command -v "$tool" >/dev/null; then
+    echo "$tool fehlt. Siehe README.md für die Einrichtung." >&2
+    exit 1
+  fi
+done
+sha256sum --check SHA256SUMS
+ares-install --device "$device" "@IPK@"
+ares-launch --device "$device" "@APPID@"
